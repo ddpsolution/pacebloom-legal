@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — PaceBloom</title>
+<style>
+  :root{
+    --bg:#FBF6F0; --surface:#FFFFFF; --primary:#FF7A5A; --on-primary:#2A1206;
+    --secondary:#6FB9A6; --text:#2A2320; --text-2:#8A7F78; --outline:#EFE4DA;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1A1613; --surface:#241F1B; --primary:#FF8A6B; --on-primary:#221009;
+      --secondary:#7FC9B6; --text:#F6EFE9; --text-2:#B0A69E; --outline:#3A322C;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 80px;}
+  nav a{color:var(--primary); text-decoration:none; font-weight:600; font-size:0.9rem;}
+  .badge{
+    display:inline-block; background:var(--primary); color:var(--on-primary);
+    font-weight:700; font-size:13px; padding:4px 12px; border-radius:999px; margin:20px 0 8px;
+  }
+  h1{font-size:1.9rem; margin:0 0 4px;}
+  .eff{color:var(--text-2); font-size:0.92rem; margin:0 0 28px;}
+  h2{font-size:1.2rem; margin:30px 0 10px; color:var(--text);}
+  p,li{margin:10px 0;}
+  a{color:var(--primary);}
+  .contact{
+    background:var(--surface); border:1px solid var(--outline); border-left:4px solid var(--primary);
+    border-radius:14px; padding:18px 22px; margin:14px 0 26px;
+  }
+  .contact a{font-weight:700; font-size:1.05rem;}
+  .note{color:var(--text-2); font-size:0.85rem;}
+  .faq{margin:8px 0 22px;}
+  .faq dt{font-weight:600; margin-top:14px;}
+  .faq dd{margin:4px 0 0; color:var(--text);}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--outline); color:var(--text-2); font-size:0.85rem;}
+  footer a{color:var(--primary);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../">← PaceBloom Legal</a></nav>
+  <span class="badge">Support</span>
+  <h1>PaceBloom — Support</h1>
+  <p class="eff">Effective date: July 31, 2026</p>
+
+  <p>Need help with PaceBloom, found a bug, or have feedback? We'd like to hear from you.</p>
+
+  <div class="contact">
+    <div>Email: <a href="mailto:support@pacebloom.app">support@pacebloom.app</a></div>
+    <div class="note">(placeholder contact — TODO: confirm/replace with the real support address before this app
+    goes live on Google Play)</div>
+  </div>
+
+  <p>When reporting an issue, it helps to include:</p>
+  <ul>
+    <li>your Android device model and Android version;</li>
+    <li>the PaceBloom version (Settings → About);</li>
+    <li>what you were doing when the problem happened, and any error message shown.</li>
+  </ul>
+
+  <h2>Common questions</h2>
+  <dl class="faq">
+    <dt>Does PaceBloom work without an internet connection?</dt>
+    <dd>Yes — PaceBloom does not use the internet at all. Every feature (step counting, water/weight/heart-rate/
+    blood-pressure tracking) works fully offline, because all your data is stored only on your device.</dd>
+
+    <dt>Why does PaceBloom ask for Camera permission?</dt>
+    <dd>Only the Heart-rate screen uses the camera, to estimate your pulse from the camera+flash. If you'd rather
+    not grant camera access, you can enter your heart rate manually instead.</dd>
+
+    <dt>Why does PaceBloom show a persistent notification?</dt>
+    <dd>Android requires a visible notification while a foreground service (used here to keep counting your steps
+    in the background) is running. You can control notification visibility in your device's notification settings,
+    but turning it off may affect background step counting depending on your Android version.</dd>
+
+    <dt>How do I delete my data?</dt>
+    <dd>See <a href="../delete-account/">Data &amp; Account Deletion</a> — since PaceBloom has no account or
+    server, you're always in full control via your device's own Settings.</dd>
+
+    <dt>Where is my data stored?</dt>
+    <dd>Only on your device. See the <a href="../privacy/">Privacy Policy</a> for full details.</dd>
+  </dl>
+
+  <h2>Legal</h2>
+  <ul>
+    <li><a href="../privacy/">Privacy Policy</a></li>
+    <li><a href="../terms/">Terms of Use</a></li>
+    <li><a href="../delete-account/">Data &amp; Account Deletion</a></li>
+  </ul>
+
+  <footer>
+    <a href="../">← Back to PaceBloom Legal</a> · <a href="../privacy/">Privacy Policy</a> ·
+    <a href="../terms/">Terms of Use</a> · <a href="../delete-account/">Data Deletion</a>
+  </footer>
+</div>
+</body>
+</html>

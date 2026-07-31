@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PaceBloom</title>
+<style>
+  :root{
+    --bg:#FBF6F0; --surface:#FFFFFF; --primary:#FF7A5A; --on-primary:#2A1206;
+    --secondary:#6FB9A6; --text:#2A2320; --text-2:#8A7F78; --outline:#EFE4DA;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1A1613; --surface:#241F1B; --primary:#FF8A6B; --on-primary:#221009;
+      --secondary:#7FC9B6; --text:#F6EFE9; --text-2:#B0A69E; --outline:#3A322C;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 80px;}
+  nav a{color:var(--primary); text-decoration:none; font-weight:600; font-size:0.9rem;}
+  .badge{
+    display:inline-block; background:var(--primary); color:var(--on-primary);
+    font-weight:700; font-size:13px; padding:4px 12px; border-radius:999px; margin:20px 0 8px;
+  }
+  h1{font-size:1.9rem; margin:0 0 4px;}
+  .eff{color:var(--text-2); font-size:0.92rem; margin:0 0 28px;}
+  .callout{
+    background:var(--surface); border:1px solid var(--outline); border-left:4px solid var(--primary);
+    border-radius:14px; padding:16px 20px; margin:18px 0 30px; font-weight:500;
+  }
+  h2{font-size:1.25rem; margin:32px 0 10px; color:var(--text);}
+  p{margin:10px 0;}
+  a{color:var(--primary);}
+  table{width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:0.92rem;}
+  th,td{text-align:left; padding:10px 12px; border-bottom:1px solid var(--outline); vertical-align:top;}
+  th{color:var(--text-2); font-weight:600; background:var(--surface);}
+  .tablewrap{overflow-x:auto; border:1px solid var(--outline); border-radius:14px;}
+  code{background:var(--surface); border:1px solid var(--outline); border-radius:6px; padding:1px 6px; font-size:0.88em;}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--outline); color:var(--text-2); font-size:0.85rem;}
+  footer a{color:var(--primary);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../">← PaceBloom Legal</a></nav>
+  <span class="badge">Privacy Policy</span>
+  <h1>PaceBloom — Privacy Policy</h1>
+  <p class="eff">Effective date: July 31, 2026</p>
+
+  <p>PaceBloom ("the App", "we", "us") is a step-counter and personal wellness tracker published for Android. This
+  Privacy Policy explains what data the App handles, how it is stored, and your choices. It is written to match
+  exactly what the App does — nothing more, nothing less.</p>
+
+  <div class="callout">
+    <strong>The short version:</strong> PaceBloom stores everything on your device only. The App does not have
+    internet access, has no ad SDK, no analytics SDK, and no account system — so nothing you enter or that the App
+    measures is ever sent to us, sold, or shared with any third party. The rest of this page explains the details.
+  </div>
+
+  <h2>1. Data the App collects and why</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Data</th><th>Where it comes from</th><th>Why we need it</th></tr>
+    <tr><td>Step count</td><td>Your device's built-in step-counter sensor, read by a foreground service (with a persistent notification, as required by Android) so steps keep counting while the App is in the background</td><td>Show your step ring, weekly/monthly/yearly charts, streaks, calories, and distance</td></tr>
+    <tr><td>Heart rate (bpm)</td><td>A camera-based measurement you start yourself (you place your finger over the camera lens/flash; the App analyzes the light pattern in real time), or manual entry if you prefer</td><td>Show an estimated heart rate and let you log how you're feeling</td></tr>
+    <tr><td>Blood pressure</td><td>Manually typed in by you (systolic, diastolic, pulse, date/time, status, note)</td><td>Show your blood-pressure history and a reference-range classification</td></tr>
+    <tr><td>Weight</td><td>Manually typed in by you</td><td>Compute BMI and show your weight history</td></tr>
+    <tr><td>Water intake</td><td>Manually typed in by you</td><td>Show your hydration progress</td></tr>
+    <tr><td>Profile (gender, height, weight, daily step goal)</td><td>Entered by you the first time you use the App, editable anytime</td><td>Personalize calorie/distance/BMI calculations and your step goal</td></tr>
+  </table></div>
+
+  <p><strong>Camera:</strong> the App asks for camera permission only when you open the Heart-rate measurement
+  screen. It uses the live camera feed to estimate your pulse; it does <strong>not</strong> take photos, record
+  video, or save any camera frames — only the resulting number (and, if you add one, your note) is saved. If you
+  decline camera permission, you can still log your heart rate by typing it in manually.</p>
+
+  <p><strong>Notifications:</strong> the App asks for notification permission to show the persistent step-count
+  notification required to keep counting steps in the background. This is a local, on-device notification — the
+  App does not use any push notification service.</p>
+
+  <h2>2. Where your data is stored</h2>
+  <p>All of the data above is stored <strong>locally on your device only</strong>, using Android's local storage
+  (DataStore). The App has <strong>no server</strong>, makes <strong>no network requests</strong> (it does not even
+  request Android's internet permission), and has <strong>no cloud backup or sync feature</strong> — so this data:</p>
+  <ul>
+    <li>is never transmitted to PaceBloom, its developer, or anyone else;</li>
+    <li>is never sold or shared with advertisers, analytics providers, or any other third party, because no such
+    integration exists in the App;</li>
+    <li>does not survive an app uninstall or a "Clear storage" action (see Section 5).</li>
+  </ul>
+
+  <h2>3. Third parties</h2>
+  <p>PaceBloom does not integrate any advertising SDK, analytics SDK, or crash-reporting SDK. We do not use Google
+  AdMob, Firebase, or any similar service in this build. If that ever changes in a future update, this Privacy
+  Policy will be updated first, and the update will describe exactly what was added and why.</p>
+
+  <h2>4. Health-information disclaimer</h2>
+  <p>The Heart-rate and Blood-pressure features are self-tracking wellness tools, not medical devices. Heart-rate
+  readings are camera-based estimates and blood-pressure entries are whatever you type in; both are provided for
+  your personal reference only and are <strong>not a medical diagnosis</strong>. Always consult a qualified
+  healthcare professional for medical advice, diagnosis, or treatment, and do not rely on the App for emergency
+  medical decisions.</p>
+
+  <h2>5. Your choices and how to delete your data</h2>
+  <p>Because there is no PaceBloom account or server-side record, deleting your data is entirely in your control,
+  on your device:</p>
+  <ul>
+    <li><strong>Clear in-app data without uninstalling:</strong> Android Settings → Apps → PaceBloom → Storage →
+    <strong>Clear storage</strong> (or "Clear data"). This immediately erases all steps, heart-rate, blood-pressure,
+    weight, water, and profile data stored by the App.</li>
+    <li><strong>Uninstall the App:</strong> removing PaceBloom deletes its private on-device storage. The App does
+    not use Android Auto Backup, so there is no cloud copy to restore later.</li>
+  </ul>
+  <p>See the <a href="../delete-account/">Data &amp; Account Deletion</a> page for step-by-step instructions.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>PaceBloom is intended for a general audience and is not directed at children. We do not knowingly collect data
+  from children, and the App does not include any account-creation or communication features that would collect
+  information from a child.</p>
+
+  <h2>7. Permissions summary</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Android permission</th><th>Used for</th></tr>
+    <tr><td><code>ACTIVITY_RECOGNITION</code></td><td>Read your device's step-counter sensor</td></tr>
+    <tr><td><code>CAMERA</code></td><td>Estimate heart rate on the Heart-rate screen only</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_HEALTH</code></td><td>Keep counting your steps while the App is in the background, with a required visible notification</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the step-count notification</td></tr>
+  </table></div>
+  <p>The App requests no location, contacts, SMS, call log, file/storage, or microphone permission, and does not
+  read any advertising identifier.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If we change what data PaceBloom collects or how it's handled, we will update this page and the effective date
+  above. Material changes will also be reflected in the App's release notes.</p>
+
+  <h2>9. Contact us</h2>
+  <p>Questions about this Privacy Policy or your data: <a href="mailto:support@pacebloom.app">support@pacebloom.app</a>
+  <em>(placeholder contact — TODO: confirm/replace with the real support address before this app goes live on
+  Google Play)</em>.</p>
+
+  <footer>
+    <a href="../">← Back to PaceBloom Legal</a> · <a href="../terms/">Terms of Use</a> ·
+    <a href="../delete-account/">Data Deletion</a> · <a href="../support/">Support</a>
+  </footer>
+</div>
+</body>
+</html>

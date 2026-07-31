@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; Account Deletion — PaceBloom</title>
+<style>
+  :root{
+    --bg:#FBF6F0; --surface:#FFFFFF; --primary:#FF7A5A; --on-primary:#2A1206;
+    --secondary:#6FB9A6; --text:#2A2320; --text-2:#8A7F78; --outline:#EFE4DA;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1A1613; --surface:#241F1B; --primary:#FF8A6B; --on-primary:#221009;
+      --secondary:#7FC9B6; --text:#F6EFE9; --text-2:#B0A69E; --outline:#3A322C;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 80px;}
+  nav a{color:var(--primary); text-decoration:none; font-weight:600; font-size:0.9rem;}
+  .badge{
+    display:inline-block; background:var(--primary); color:var(--on-primary);
+    font-weight:700; font-size:13px; padding:4px 12px; border-radius:999px; margin:20px 0 8px;
+  }
+  h1{font-size:1.9rem; margin:0 0 4px;}
+  .eff{color:var(--text-2); font-size:0.92rem; margin:0 0 28px;}
+  h2{font-size:1.2rem; margin:30px 0 10px; color:var(--text);}
+  p,li{margin:10px 0;}
+  a{color:var(--primary);}
+  .steps{
+    background:var(--surface); border:1px solid var(--outline); border-radius:18px;
+    padding:18px 22px; margin:14px 0 20px;
+  }
+  .steps ol{margin:0; padding-left:20px;}
+  .steps ol li{margin:8px 0;}
+  .note{color:var(--text-2); font-size:0.9rem;}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--outline); color:var(--text-2); font-size:0.85rem;}
+  footer a{color:var(--primary);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../">← PaceBloom Legal</a></nav>
+  <span class="badge">Data &amp; Account Deletion</span>
+  <h1>PaceBloom — Data &amp; Account Deletion</h1>
+  <p class="eff">Effective date: July 31, 2026</p>
+
+  <p>PaceBloom does not have user accounts, sign-in, or a server — every step, heart-rate reading, blood-pressure
+  entry, weight/water log, and profile value you see in the App lives <strong>only in local storage on your
+  device</strong>. There is no PaceBloom record of you anywhere else to delete, because none is ever created off
+  your device (the App has no internet access).</p>
+
+  <p>This means you are always in full, immediate control of your data, using either method below.</p>
+
+  <h2>Option A — Clear your data without uninstalling</h2>
+  <div class="steps">
+    <ol>
+      <li>Open your device's <strong>Settings</strong>.</li>
+      <li>Go to <strong>Apps</strong> (or "Apps &amp; notifications").</li>
+      <li>Select <strong>PaceBloom</strong>.</li>
+      <li>Tap <strong>Storage &amp; cache</strong> (or "Storage").</li>
+      <li>Tap <strong>Clear storage</strong> (on some Android versions this is labeled "Clear data").</li>
+    </ol>
+  </div>
+  <p>This immediately and permanently erases all data the App has stored — steps, heart-rate history,
+  blood-pressure history, weight/BMI history, water intake, and your profile — while keeping the App installed with
+  a fresh, empty state. <strong>This action cannot be undone.</strong></p>
+
+  <h2>Option B — Uninstall the App</h2>
+  <div class="steps">
+    <ol>
+      <li>Long-press the PaceBloom icon, or go to <strong>Settings → Apps → PaceBloom</strong>.</li>
+      <li>Tap <strong>Uninstall</strong>.</li>
+    </ol>
+  </div>
+  <p>Uninstalling removes the App and all of its private on-device data. PaceBloom does not use Android's cloud
+  Auto Backup feature, so there is no cloud copy that could later restore this data if you reinstall — reinstalling
+  gives you a completely fresh App.</p>
+
+  <h2>What is not deleted by these steps</h2>
+  <p>Neither option affects data outside the App itself — for example, if your phone's operating system separately
+  recorded step data (such as Google Fit or a manufacturer's own health app) independent of PaceBloom, that is a
+  different app's data and must be deleted through that app's own settings.</p>
+
+  <h2>How long does deletion take?</h2>
+  <p>Both options above are <strong>instant</strong> — the data is removed from your device the moment you complete
+  the step, with no processing delay, because there is no server-side copy to separately purge.</p>
+
+  <h2>Need help?</h2>
+  <p>If you have any trouble with the steps above, or a question about what data PaceBloom keeps, contact us at
+  <a href="mailto:support@pacebloom.app">support@pacebloom.app</a>
+  <span class="note">(placeholder contact — TODO: confirm/replace with the real support address before this app
+  goes live on Google Play)</span>.</p>
+
+  <footer>
+    <a href="../">← Back to PaceBloom Legal</a> · <a href="../privacy/">Privacy Policy</a> ·
+    <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a>
+  </footer>
+</div>
+</body>
+</html>
